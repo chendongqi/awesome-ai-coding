@@ -73,6 +73,7 @@
 - **[Serena](https://github.com/oraios/serena)** - 强大的开源编码智能体工具包，提供语义检索和代码编辑能力，本地运行无需 API Key
 - **[OpenAutoGLM](https://github.com/zai-org/open-autoglm)** - 自动操作用户 Android 手机完成任务的智能体系统，支持自然语言控制
 - **[SuperClaude Framework](https://github.com/superclaude-org/superclaude_framework)** - 完整的软件开发工作流框架，专为 AI 编码代理设计，提供 30 个命令和 16 个专业化智能体
+- **[Orkas](https://orkas.ai/?lang=zh&source=gh_ai_coding_hub)** - 本地优先的桌面工作台，可在项目目录运行已安装的 Codex、Claude Code 与 OpenCode，在同一界面组织编码任务。
 
 ---
 
