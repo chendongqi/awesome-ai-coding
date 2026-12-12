@@ -73,6 +73,7 @@
 - **[Serena](https://github.com/oraios/serena)** - Powerful open-source coding agent toolkit providing semantic search and code editing capabilities, runs locally without API Key
 - **[OpenAutoGLM](https://github.com/zai-org/open-autoglm)** - Agent system that automatically operates Android phones to complete tasks, supports natural language control
 - **[SuperClaude Framework](https://github.com/superclaude-org/superclaude_framework)** - Complete software development workflow framework designed for AI coding agents, provides 30 commands and 16 specialized agents
+- **[Orkas](https://orkas.ai/?source=gh_ai_coding_hub)** - Local-first desktop workspace for running installed Codex, Claude Code, and OpenCode in a project folder and organizing coding tasks.
 
 ---
 
