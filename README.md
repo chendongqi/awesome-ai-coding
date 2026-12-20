@@ -41,6 +41,7 @@
 - **[Trae](https://trae.io/)** - AI Coding IDE by ByteDance
 - **[Windsurf](https://windsurf.com/)** - Complete AI coding IDE with Cascade AI assistant, supporting MCP, plugins, and automated workflows
 - **[CodeBuddy](https://codebuddy.ai/)** - AI programming assistant
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Terminal Tools
 
