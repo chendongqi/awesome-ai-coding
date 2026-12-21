@@ -189,6 +189,7 @@
 - **[Awesome Agent Skills (Libukai)](https://github.com/libukai/awesome-agent-skills)** - Another excellent Agent Skills resource collection
 - **[OpenSkills](https://github.com/numman-ali/openskills)** - Open-source Agent Skills collection
 - **[Skills](https://skills.sh)** - The Open Agent Skills Eco System
+- **[Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)** - Curated list of Agent Skills for web scraping, crawling and browser automation
 
 ---
 

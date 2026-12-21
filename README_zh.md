@@ -189,6 +189,7 @@
 - **[Awesome Agent Skills (Libukai)](https://github.com/libukai/awesome-agent-skills)** - 另一个优秀的 Agent Skills 资源集合
 - **[OpenSkills](https://github.com/numman-ali/openskills)** - 开源 Agent Skills 集合
 - **[Skills](https://skills.sh)** - 开放Agent Skills生态系统
+- **[Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)** - 精选的 Agent Skills 列表，涵盖网页抓取、爬取和浏览器自动化
 
 ---
 
