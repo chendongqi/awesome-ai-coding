@@ -123,6 +123,7 @@
 
 - **[System Prompt Leak](https://github.com/asgeirtj/system_prompts_leaks)** - Collection of system prompts from mainstream LLMs (ChatGPT, Claude, Gemini, etc.)
 - **[System Prompts and Models of AI Tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)** - Contains over 30,000+ lines of AI tool structure and functional insights, covering system prompts for code development AI tools
+- **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** - Local zero-dependency Rust CLI (MIT) that compresses prompts/context, dedupes logs, compacts JSON, and estimates tokens so Claude usage limits last longer; no network or API key (`cargo install claude-limit-saver`)
 
 ### Prompt Resources
 
