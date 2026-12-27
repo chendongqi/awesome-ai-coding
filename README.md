@@ -61,6 +61,7 @@
 - **[JoyAgent-JDGeni](https://github.com/jd-opensource/joyagent-jdgenie)** - JD.com's open-source end-to-end product-level general agent system
 - **[500 AI Agents](https://github.com/ashishpatel26/500-AI-Agents-Projects)** - Curated collection of AI agent use cases across various industries
 - **[Agent Design Patterns](https://github.com/fzy2012/rhzl-Agentic-Design-Patterns-cn)** - AI agent design patterns Chinese translation project
+- **[Plex AI](https://github.com/pnetcloud/plex-ai)** - Configures specialist coding agents with per-role model profiles and structured task handoffs
 
 ### Agent Development Frameworks
 
