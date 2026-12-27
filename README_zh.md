@@ -61,6 +61,7 @@
 - **[JoyAgent-JDGeni](https://github.com/jd-opensource/joyagent-jdgenie)** - 京东开源的端到端产品级通用智能体系统
 - **[500 AI Agents](https://github.com/ashishpatel26/500-AI-Agents-Projects)** - 精心策划的 AI 智能体用例集合，涵盖各个行业
 - **[Agent Design Patterns](https://github.com/fzy2012/rhzl-Agentic-Design-Patterns-cn)** - AI 智能体设计模式中文翻译项目
+- **[Plex AI](https://github.com/pnetcloud/plex-ai)** - 为专业编码代理设置模型档位，并通过结构化消息交接任务
 
 ### 智能体开发框架
 
